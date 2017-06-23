@@ -1,0 +1,6 @@
+= jcp Wiki =
+
+This is the default home page for your project's wiki.
+
+This wiki uses Mediawiki formatting.
+
